@@ -6,3 +6,5 @@ This is a test page to play with Github Wiki.
 * b
 * c
 * d
+
+[Testing Google link](https://google.com)
